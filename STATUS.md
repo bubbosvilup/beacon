@@ -1141,3 +1141,8 @@ High-level technical log (sanitized).
 - Risultato: abilitata sperimentazione sicura via feature flag.
 - Next: mettere in guardia team su cambiamenti breaking.
 
+## 2026-11-28
+- Testing leggero: sanity checks e regressioni rapide.
+- Risultato: abilitata sperimentazione sicura via feature flag.
+- Next: ridurre ulteriormente duplicazioni e semplificare flusso.
+
