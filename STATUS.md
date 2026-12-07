@@ -1146,3 +1146,8 @@ High-level technical log (sanitized).
 - Risultato: abilitata sperimentazione sicura via feature flag.
 - Next: ridurre ulteriormente duplicazioni e semplificare flusso.
 
+## 2026-12-07
+- Uniformare stile dei test e fixare flaky storici.
+- Risultato: codice piA1 leggibile e prevedibile.
+- Next: fare dry-run in staging e valutare log/metriche.
+
