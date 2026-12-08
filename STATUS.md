@@ -1151,3 +1151,8 @@ High-level technical log (sanitized).
 - Risultato: codice piA1 leggibile e prevedibile.
 - Next: fare dry-run in staging e valutare log/metriche.
 
+## 2026-12-08
+- Migliorare tracciabilita con ID e log correlati.
+- Risultato: riduzione duplicazioni e minor rischio di regressioni.
+- Next: preparare doc breve per on-call/hand-off.
+
