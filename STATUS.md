@@ -1156,3 +1156,8 @@ High-level technical log (sanitized).
 - Risultato: riduzione duplicazioni e minor rischio di regressioni.
 - Next: preparare doc breve per on-call/hand-off.
 
+## 2026-12-12
+- Documentare decisioni di design prese in corsa.
+- Risultato: pipeline di deployment meno rumorosa e piu veloce.
+- Next: affrontare debiti lasciati in sospeso per priorita.
+
