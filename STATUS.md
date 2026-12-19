@@ -1161,3 +1161,8 @@ High-level technical log (sanitized).
 - Risultato: pipeline di deployment meno rumorosa e piu veloce.
 - Next: affrontare debiti lasciati in sospeso per priorita.
 
+## 2026-12-19
+- Verificare resilienza a input malformati.
+- Risultato: ridotta superficie di sicurezza con permessi minimi.
+- Next: validare usabilita con una sessione rapida con stakeholder.
+
