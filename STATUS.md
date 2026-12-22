@@ -1166,3 +1166,8 @@ High-level technical log (sanitized).
 - Risultato: ridotta superficie di sicurezza con permessi minimi.
 - Next: validare usabilita con una sessione rapida con stakeholder.
 
+## 2026-12-22
+- Creare esempi d'uso essenziali per le API esposte.
+- Risultato: maggiore copertura su scenari critici.
+- Next: definire monitor per regressioni note.
+
