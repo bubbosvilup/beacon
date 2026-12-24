@@ -1171,3 +1171,8 @@ High-level technical log (sanitized).
 - Risultato: maggiore copertura su scenari critici.
 - Next: definire monitor per regressioni note.
 
+## 2026-12-24
+- Ridurre dimensione dei bundle/artefatti generati.
+- Risultato: abilitata sperimentazione sicura via feature flag.
+- Next: segmentare carico per evitare hotspot.
+
