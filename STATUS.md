@@ -1176,3 +1176,8 @@ High-level technical log (sanitized).
 - Risultato: abilitata sperimentazione sicura via feature flag.
 - Next: segmentare carico per evitare hotspot.
 
+## 2026-12-25
+- Pulizia tecnica: rimozione dead code e naming coerente.
+- Risultato: flusso di setup piu rapido e documentato.
+- Next: isolare feature flag e definire default sicuro.
+
