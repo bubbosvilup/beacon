@@ -1181,3 +1181,8 @@ High-level technical log (sanitized).
 - Risultato: flusso di setup piu rapido e documentato.
 - Next: isolare feature flag e definire default sicuro.
 
+## 2026-12-26
+- Bugfix e stabilizzazione su edge case.
+- Risultato: minori fallimenti transitori grazie a retry controllati.
+- Next: allineare checklist di rilascio con le ultime modifiche.
+
